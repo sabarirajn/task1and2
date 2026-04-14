@@ -1,0 +1,53 @@
+
+print("hello world")
+
+x=2
+y=4
+#add
+print(x+y)
+
+#sub
+print(x-y)
+
+print(x/y)
+print(x//y)
+print(x%y)
+
+a=0.5
+b=2
+print(a**b)
+
+height = 4
+base = 9
+print(0.5*base*height)
+
+a=10
+b=20
+print((a+b)**2)
+print((a-b)**2)
+print((a**2)-(b**2))
+
+a=5
+b=6
+x=a
+a=b
+b=x
+print(a,b)
+
+km=0.63
+mile = 1.609
+print(km/mile)
+
+c=2
+fahrenheit = print((c*1.8)+32)
+
+
+number=1234
+print(number%10)
+
+number=1234
+print(number%100)
+
+number = 54623
+print((number//100)%10)
+print(6**2)
