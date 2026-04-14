@@ -1,0 +1,74 @@
+'''
+x=int(input("enter a number"))
+y=int(input("enter a number"))  
+if (x<y):
+    print("given number is smaller")
+else:
+    print("given number is smaller")
+
+y=999
+if y%2==0:
+    print("even")
+else:
+    print("odd")
+
+
+y=990
+if y%5==0:
+    print("multiple")
+else:
+    print("not multiple")
+
+y=990
+if y%10==0:
+    print("multiple")
+else:
+    print("not multiple")
+
+
+if int(input(type))>0:
+    print("the given no is absolute value")
+else:
+
+x=int(input("enter the number"))
+if (9>x<99):
+          print("two digits")
+else:
+    print("not two digits")
+
+
+x=int(input("enter the number"))
+if (99>x<999):
+          print("three digits")
+else:
+    print("not three digits")
+
+
+
+y=990
+if y%10==0:
+    print("ends zero")
+else:
+    print("not ends zero")
+x
+
+y=8
+if y**2>=50:
+    print("it is above fifty")
+else:
+    print("it is less than fifty")
+
+x=int(input("enter a number"))
+y=int(input("enter a number"))  
+if (x-y==0):
+    print("given number = 0")
+else:
+    print("given number not = 0")
+'''
+mark=int(input("enter mark"))
+if mark>50:
+          print("pass")
+else:
+    print("fail")
+
+
